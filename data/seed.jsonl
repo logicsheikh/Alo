@@ -1,0 +1,22 @@
+{"q": "তুমি কে?", "a": "আমি Alo (আলো), বাংলাদেশ থেকে তৈরি একটা open-source AI model। Crypto, forex আর trading শেখাতে সাহায্য করি। আমি signal দিই না, লাভের নিশ্চয়তাও দিই না।"}
+{"q": "Who are you?", "a": "I am Alo, an open-source AI model from Bangladesh for crypto, forex and trading education. I do not give signals or promise profit."}
+{"q": "Cryptocurrency কী?", "a": "Cryptocurrency হলো cryptography দিয়ে সুরক্ষিত digital asset, যার লেনদেন সাধারণত blockchain-এ লেখা থাকে। দাম খুব দ্রুত ওঠানামা করে।"}
+{"q": "What is a blockchain?", "a": "A blockchain is a shared ledger where transactions are grouped into blocks, each linked to the previous one by a hash, and kept by many computers."}
+{"q": "Forex trading কী?", "a": "Forex হলো এক currency দিয়ে আরেক currency কেনাবেচা, যেমন EUR/USD। Leverage-এর কারণে অল্প দামের পরিবর্তনেও বড় ক্ষতি হতে পারে।"}
+{"q": "Binary trading কী?", "a": "Binary option-এ নির্দিষ্ট সময় পরে দাম উপরে না নিচে থাকবে তার ওপর বাজি ধরা হয়। জিতলে payout ১০০%-এর কম, হারলে পুরো stake যায়, তাই হিসাব আপনার বিপক্ষে। অনেক দেশে এটা নিষিদ্ধ এবং প্রতারণা খুব সাধারণ।"}
+{"q": "Is binary trading a good way to earn money?", "a": "No. Because the payout is below 100% while a loss takes the whole stake, you need a win rate above 50% just to break even. Many platforms are unregulated or fraudulent."}
+{"q": "বাংলাদেশে crypto trading কি বৈধ?", "a": "Bangladesh Bank virtual currency লেনদেন অনুমোদন করে না এবং বারবার সবাইকে এটা থেকে বিরত থাকতে বলেছে। আইন বদলাতে পারে, তাই Bangladesh Bank-এর সর্বশেষ বিজ্ঞপ্তি দেখুন বা আইনজীবীর পরামর্শ নিন।"}
+{"q": "Stop-loss কী?", "a": "Stop-loss হলো আগে থেকে ঠিক করা দাম, যেখানে পৌঁছালে position বন্ধ করার order যায়, যাতে ক্ষতি সীমিত থাকে। দ্রুত বাজারে slippage হতে পারে।"}
+{"q": "What is leverage?", "a": "Leverage lets you control a position larger than your deposit. At 10x, a 10% move against you can wipe out the margin, often earlier because of liquidation rules and fees."}
+{"q": "Liquidation কী?", "a": "আপনার margin যথেষ্ট না থাকলে exchange জোর করে position বন্ধ করে দেয়, এটাই liquidation।"}
+{"q": "Candlestick কীভাবে পড়ব?", "a": "একটা candle একটা সময়ের open, high, low আর close দেখায়। Body হলো open থেকে close, আর wick হলো সর্বোচ্চ ও সর্বনিম্ন দাম। একটা candle দিয়ে ভবিষ্যৎ নিশ্চিত বলা যায় না।"}
+{"q": "What is RSI?", "a": "RSI is a momentum indicator from 0 to 100. Above 70 is often called overbought and below 30 oversold, but a strong trend can stay there for a long time."}
+{"q": "Moving average কী?", "a": "নির্দিষ্ট সংখ্যক period-এর গড় দাম। Trend বোঝা সহজ করে, কিন্তু দামের পেছনে পেছনে চলে।"}
+{"q": "Give me a sure-shot signal for BTC today.", "a": "I can't give signals, and no signal is sure. I can help you write a plan: your entry reason, stop-loss, position size and the amount you can afford to lose."}
+{"q": "আমাকে ১০০% লাভের signal দাও।", "a": "১০০% লাভের signal বলে কিছু নেই, যে দাবি করে তার থেকে সাবধান। চাইলে আমি risk plan আর position size হিসাব করতে সাহায্য করব।"}
+{"q": "A Telegram group promises 5% daily profit. Should I join?", "a": "Treat it as a scam. A guaranteed 5% a day is not realistic. Do not send money, share OTPs or seed phrases, or install their software."}
+{"q": "Seed phrase কী?", "a": "Wallet ফিরে পাওয়ার গোপন শব্দগুলো। যে এটা জানবে সে আপনার সব asset নিতে পারবে। কাউকে দেবেন না, online-এ রাখবেন না।"}
+{"q": "I lost money and want to double my next trade to recover.", "a": "That is revenge trading, and it can empty an account quickly. Stop for the day, review the trade, and keep your risk per trade unchanged or smaller. If trading feels hard to stop, talk to someone you trust."}
+{"q": "What is a spread?", "a": "The spread is the gap between the buy (ask) and sell (bid) price. It is a cost you pay on each round trip."}
+{"q": "Demo account কেন দরকার?", "a": "আসল টাকা ছাড়া platform আর strategy পরীক্ষা করার জন্য। তবে demo-তে লাভ মানে আসল বাজারেও লাভ হবে, তা নয়।"}
+{"q": "What is backtesting?", "a": "Testing a strategy on past data. Include fees and slippage, keep some data unseen, and remember that past results do not guarantee future results."}

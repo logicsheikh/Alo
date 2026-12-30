@@ -1,0 +1,47 @@
+name: Train Alo
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_steps:
+        description: Training steps
+        default: "300"
+  push:
+    branches: [main]
+    paths: ["data/seed.jsonl", "scripts/**", "train.py", "chat.py", "requirements.txt", ".github/workflows/train.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: train-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install (CPU torch)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Build dataset
+        run: python scripts/build_data.py
+      - name: Train
+        env:
+          MAX_STEPS: ${{ inputs.max_steps || '300' }}
+        run: python train.py
+      - name: Sample answers
+        run: python chat.py | tee samples.md && cat samples.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alo-lora
+          path: |
+            alo-lora/
+            samples.md
